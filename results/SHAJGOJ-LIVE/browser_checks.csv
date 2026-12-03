@@ -1,0 +1,10 @@
+id,status,actual,evidence_type
+AUT-01,Pass,"sunscreen returned multiple relevant products including Skin Cafe and Dot & Key sunscreen",Browser accessibility output
+AUT-02,Pass,"xyzabc123 displayed No results found.",Browser accessibility output
+AUT-03,Partial,"Skin category loaded with heading Skin and products. Full K-Beauty Sunscreen descent was not exercised.",Browser accessibility output
+AUT-05,Pass,"Dot & Key Vitamin C + E Sunscreen listing and detail both showed BDT 999 for 80gm. Detail SKU 31954.",Browser accessibility output
+AUT-06,Pass,"Dot & Key displayed BDT 1800 original and BDT 999 selling, BDT 801 savings and 45% off. 801/1800 = 44.5%, rounding to 45%.",Browser accessibility output
+LIVE-EMPTY,Pass,"BAG 0 opened the side panel with Your Shopping Bag is Empty and START SHOPPING. Close Cart was used.",Browser accessibility output
+PROBE-01,Blocked,"Standalone Playwright Edge navigation probe produced no result and was interrupted.",Execution session
+LOCATOR-01,Failed attempt,"Search role matched three fields on results view. Header input was then scoped with the observed placeholder.",Browser tool diagnostic
+NAV-01,Failed attempt,"Product link click did not change category tab. Opening its captured href loaded product details.",Browser tool diagnostic

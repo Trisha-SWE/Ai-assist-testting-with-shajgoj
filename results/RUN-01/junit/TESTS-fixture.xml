@@ -1,0 +1,147 @@
+<testsuite name="fixture.Deterministic Shajgoj-inspired fixture rules" tests="12" errors="0" failures="0" skipped="0" time="0.03194" timestamp="2026-12-04T01:37:32.653739" hostname="DESKTOP-94E2O8D"><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-01A Valid case-insensitive partial match" status="passed" time="0.001599"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-01A Valid case-insensitive partial match
+    When I search for "sUNScReEN" ... passed in 0.001s
+    Then the matching product IDs are "laneige" ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-01B Unmatched input" status="passed" time="0.00152"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-01B Unmatched input
+    When I search for "xyzabc123" ... passed in 0.001s
+    Then the page model has no matching products ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-01C Empty search" status="passed" time="0.001489"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-01C Empty search
+    When I submit blank search ... passed in 0.001s
+    Then the matching product IDs are "laneige hotnude bob shade27 threshold" ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-02 Inclusive price endpoints" status="passed" time="0.002002"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-02 Inclusive price endpoints
+    Given the active price range is 299 to 335 ... passed in 0.001s
+    When I list products using selling price ... passed in 0.001s
+    Then the matching product IDs are "laneige hotnude bob shade27" ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-03 Price basis changes membership in both directions" status="passed" time="0.003403"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-03 Price basis changes membership in both directions
+    Given the active price range is 300 to 400 ... passed in 0.001s
+    When I list products using original price ... passed in 0.001s
+    Then the matching product IDs are "laneige bob" ... passed in 0.001s
+    When I list products using selling price ... passed in 0.001s
+    Then the matching product IDs are "shade27" ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-04 Remove one filter and reset all" status="passed" time="0.006309"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-04 Remove one filter and reset all
+    Given the active price range is 300 to 400 ... passed in 0.001s
+    And the active brand is "Swiss Beauty" ... passed in 0.001s
+    When I list products using selling price ... passed in 0.001s
+    Then the matching product IDs are "shade27" ... passed in 0.001s
+    When I remove the price filter ... passed in 0.001s
+    And I list products using selling price ... passed in 0.001s
+    Then the matching product IDs are "hotnude shade27 threshold" ... passed in 0.001s
+    When I clear all filters ... passed in 0.001s
+    And I list products using selling price ... passed in 0.001s
+    Then the matching product IDs are "laneige hotnude bob shade27 threshold" ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-05 Quantity floor" status="passed" time="0.001684"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-05 Quantity floor
+    When I add hotnude ... passed in 0.001s
+    And I decrement hotnude ... passed in 0.001s
+    Then hotnude quantity is 1 ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-06A Exact eligible delivery threshold" status="passed" time="0.001148"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-06A Exact eligible delivery threshold
+    When I add threshold ... passed in 0.001s
+    Then Swiss Beauty has 0 BDT remaining to the 999 BDT threshold ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-06B Mixed-brand delivery shortfall" status="passed" time="0.00224"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-06B Mixed-brand delivery shortfall
+    When I add hotnude ... passed in 0.001s
+    And I add bob ... passed in 0.001s
+    Then the bag total is 598 BDT ... passed in 0.001s
+    And Swiss Beauty has 700 BDT remaining to the 999 BDT threshold ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-07 Quantity arithmetic, snapshot persistence and removal" status="passed" time="0.005503"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-07 Quantity arithmetic, snapshot persistence and removal
+    When I add hotnude ... passed in 0.001s
+    And I add bob ... passed in 0.001s
+    And I add bob ... passed in 0.001s
+    And I restore the bag from its saved snapshot ... passed in 0.001s
+    Then bob quantity is 2 ... passed in 0.001s
+    And the bag total is 897 BDT ... passed in 0.001s
+    When I remove bob from the bag ... passed in 0.001s
+    And I remove hotnude from the bag ... passed in 0.001s
+    Then the bag is empty ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-08 Stock handling and discount rounding" status="passed" time="0.001677"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-08 Stock handling and discount rounding
+    When I add shade27 ... passed in 0.001s
+    Then shade27 quantity is 0 ... passed in 0.001s
+    And shade27 saves 115 BDT at 26 percent ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="fixture.Deterministic Shajgoj-inspired fixture rules" name="OFF-09 Category and price sorting" status="passed" time="0.003363"><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: OFF-09 Category and price sorting
+    Given the active category is "Makeup" ... passed in 0.001s
+    When I list products using selling price ... passed in 0.001s
+    Then the selling prices are "299 299 335 999" ... passed in 0.001s
+    When I sort descending ... passed in 0.001s
+    Then the selling prices are "999 335 299 299" ... passed in 0.001s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>
