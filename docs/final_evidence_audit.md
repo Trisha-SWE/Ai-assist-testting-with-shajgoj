@@ -1,5 +1,23 @@
 # Shajgoj ST421 evidence audit
 
+## Verified recovery
+
+| Evidence | Recovery outcome |
+| --- | --- |
+| Integrated live Playwright | 5/5 passed, including guest bag insertion |
+| VAmPI GET / | HTTP 200, JSON identity verified, 27.195 ms |
+| Passive ZAP 2.17.1 | 5 unique rules, 9 instances and 3 corroborated header observations |
+| Locust formal | 37 requests, zero failures, 1.235 req/s, p50 5 ms, p95 9 ms, p99 9 ms |
+
+One historical phase is now complete against its bounded technical scope. Nine remain partial because of the original project criteria and academic evidence gaps. See the current [phase tracker](phase_tracker.md). The retained inventory below describes the earlier audit snapshot.
+
+- [Live JSON](../results/SHAJGOJ-LIVE/RECOVERY-RUN-01/live.json)
+- [API JSON](../results/LOCAL-API/RECOVERY-RUN-01/result.json)
+- [ZAP JSON](../results/LOCAL-ZAP/RECOVERY-RUN-01/zap.json)
+- [Formal Locust CSV](../results/LOCAL-PERFORMANCE/FORMAL-01/locust_stats.csv)
+
+## Earlier audit snapshot
+
 The audit checked the ten phase commits and the archived evidence at the published snapshot below. Eight phases are partial and two are blocked. The ten commits represent the available work.
 
 | Evidence category | Verified outcome |

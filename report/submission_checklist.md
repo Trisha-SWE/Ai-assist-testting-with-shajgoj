@@ -5,7 +5,8 @@
 - [x] Live browser observations recorded independently of fixture evidence.
 - [ ] Recover original P1 prompt/output, teacher sample TOC, review records and original screenshots.
 - [ ] Obtain student-authored threat notes, working hours and personal reflection. Confirm review decisions.
-- [ ] Verify remaining live case coverage and archive screenshots.
-- [ ] Confirm instructor acceptance of the local VAmPI lab and enable approved tools and loopback execution.
-- [ ] Obtain authorized Git write access and verify each phase commit remotely.
+- [x] Execute five integrated live scenarios and archive private screenshots.
+- [x] Execute the local API check, passive ZAP and bounded Locust profiles.
+- [ ] Confirm instructor acceptance of the local VAmPI lab and assess additional live coverage.
+- [x] Verify the ten phase commits and approved Git access.
 - [ ] Complete final evidence and page audit after filling the gaps.

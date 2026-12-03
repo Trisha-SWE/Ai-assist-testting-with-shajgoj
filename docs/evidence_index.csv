@@ -9,3 +9,8 @@ Live,actual browser observations,results/SHAJGOJ-LIVE/browser_checks.csv,Five pa
 Local API,blocked prerequisite,results/LOCAL-API/result.json,Socket denied before HTTP
 Original screenshots,unavailable,private source pending,No crop or mask performed
 Original P1,unavailable,private source pending,Only aggregate counts were supplied
+Recovery API,actual HTTP execution,results/LOCAL-API/RECOVERY-RUN-01/result.json,HTTP 200 and four passing assertions
+Recovery ZAP,actual passive execution,results/LOCAL-ZAP/RECOVERY-RUN-01/scan.json,5 distinct rules and 9 instances with 3 corroborated header observations
+Recovery Locust smoke,actual performance execution,results/LOCAL-PERFORMANCE/SMOKE/locust_stats.csv,6 requests and zero failures
+Recovery Locust formal,actual performance execution,results/LOCAL-PERFORMANCE/FORMAL-01/locust_stats.csv,37 requests and zero failures
+Recovery live suite,actual Playwright browser execution,results/SHAJGOJ-LIVE/RECOVERY-RUN-01/live.json,5 passed with private screenshots
