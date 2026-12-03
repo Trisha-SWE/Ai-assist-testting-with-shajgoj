@@ -1,0 +1,11 @@
+reference,classification,artifact,verification
+Brief,historical student-supplied narrative,private attachment,Read directly
+Environment,actual tool checks,docs/environment.md,Verified locally
+RUN-01,actual offline execution,results/RUN-01/run.json,12 scenarios and 50 steps passed
+RUN-02,actual offline execution,results/RUN-02/run.json,12 scenarios and 50 steps passed
+Mutation,actual offline execution,reviews/test-the-test/mutated/behave.json,One selected scenario failed
+Restoration,actual offline execution,reviews/test-the-test/restored/behave.json,One selected scenario passed
+Live,actual browser observations,results/SHAJGOJ-LIVE/browser_checks.csv,Five passes and one partial plus failed attempts
+Local API,blocked prerequisite,results/LOCAL-API/result.json,Socket denied before HTTP
+Original screenshots,unavailable,private source pending,No crop or mask performed
+Original P1,unavailable,private source pending,Only aggregate counts were supplied

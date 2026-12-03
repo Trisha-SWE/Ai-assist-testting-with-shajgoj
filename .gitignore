@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.env
+.env.*
+output/
+evidence/originals/
+*.docx
+*.pdf
+*.har
+playwright/.auth/
+report/build_review.py
+report/report_draft.md
