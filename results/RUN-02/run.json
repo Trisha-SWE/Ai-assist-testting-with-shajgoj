@@ -1,0 +1,41 @@
+{
+  "command": [
+    "E:\\shajgoj\\.venv\\Scripts\\python.exe",
+    "-m",
+    "behave",
+    "--tags=@offline",
+    "--format=json",
+    "--outfile",
+    "results\\RUN-02\\behave.json",
+    "--junit",
+    "--junit-directory",
+    "results\\RUN-02\\junit",
+    "--no-color"
+  ],
+  "git_head": "093377c600fc72fb0f003a1055362e0770405475",
+  "source_sha256": {
+    "automation/live_probe.py": "e3288a477d42c06c378955adef92d53cf751f73c3eb80555c47f27f5de1348ee",
+    "automation/model.py": "c9b4aa5a51fa6442fd503bbc17a1714c2d7c530153e426c4e1321262f3d20517",
+    "features/environment.py": "51fd12fe1fa5bb356572ae65a88db5609b0dba2857b6ff4d7c72fb636a090bd8",
+    "features/fixture.feature": "2c47db22a13abbdc8f86a915d082dd6858b53ab802f1bf2760ee296798252b7e",
+    "features/steps/bag_steps.py": "a1bf5dc82f44801264c9a436294f31b66aae357c02e968e919b9d102d0add8bf",
+    "features/steps/catalogue_steps.py": "13aab9b8387cfbe2cc67238091d6345d056e73be855dfbac0bafa0ba6a4c1995",
+    "fixtures/catalogue.json": "bc0ff2586d07c0e85d2ef7f26a2f27005335eecee02653c5a33d7d641385b9bf",
+    "run.py": "fd7f3c6256b0ffb18a8e736f81f723d1c8c448e1428aead6b74851b4b61f767d"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.2",
+    "behave": "1.3.3",
+    "playwright": "1.65.2"
+  },
+  "start": "2026-12-04T01:37:59.020970+06:00",
+  "end": "2026-12-04T01:37:59.511276+06:00",
+  "exit_code": 0,
+  "junit_totals": {
+    "tests": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}
