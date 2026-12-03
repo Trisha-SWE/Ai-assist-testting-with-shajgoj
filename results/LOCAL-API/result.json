@@ -1,0 +1,8 @@
+{
+  "method": "GET",
+  "url": "http://127.0.0.1:5000/",
+  "start": "2026-12-04T01:41:15.227872+06:00",
+  "outcome": "blocked",
+  "reason": "<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>",
+  "end": "2026-12-04T01:41:15.263855+06:00"
+}
