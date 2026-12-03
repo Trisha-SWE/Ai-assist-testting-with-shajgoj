@@ -1,0 +1,7 @@
+id,stride,asset,likelihood,impact,risk,state
+SR-01,Spoofing,Guest bag,2,3,6,Hypothesis
+SR-02,Tampering,Bag pricing,2,3,6,Hypothesis
+SR-03,Repudiation,Review history,2,2,4,Hypothesis
+SR-04,Information disclosure,QA evidence,2,3,6,Hypothesis
+SR-05,Denial of service,Catalogue availability,2,2,4,Hypothesis
+SR-06,Elevation of privilege,Review moderation,1,3,3,Hypothesis

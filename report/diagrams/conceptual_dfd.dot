@@ -1,0 +1,23 @@
+digraph Shajgoj {
+  rankdir=LR;
+  node [shape=box];
+  guest [label="Guest shopper and browser"];
+  subgraph cluster_shop {
+    label="Public storefront trust boundary";
+    shop [label="Shajgoj public UI"];
+    store [label="Catalogue and guest bag state (inferred)"];
+    shop -> store [label="Catalogue and bag operations"];
+    store -> shop [label="Prices, stock and bag state"];
+  }
+  guest -> shop [label="HTTPS search, details, reviews, bag"];
+  shop -> guest [label="Listings and guest bag"];
+  subgraph cluster_qa {
+    label="Restricted QA workspace";
+    qa [label="QA runner"];
+    vault [label="Private evidence"];
+    lab [label="Separate localhost VAmPI lab (planned)"];
+    qa -> vault [label="Artifact capture"];
+    qa -> lab [label="Approved read-only lab traffic"];
+  }
+  qa -> shop [label="Serial functional browser checks"];
+}

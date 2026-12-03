@@ -1,0 +1,11 @@
+digraph Workflow {
+rankdir=TB;
+node [shape=box];
+n0 [label="Likelihood 1 to 3"];
+n0 -> n1;
+n1 [label="Impact 1 to 3"];
+n1 -> n2;
+n2 [label="Multiply to rate risk"];
+n2 -> n3;
+n3 [label="Review scores 6 to 9 first"];
+}
