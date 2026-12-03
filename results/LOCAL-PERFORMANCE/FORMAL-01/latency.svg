@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-label="Recorded cumulative Locust latency over time">
+<rect width="900" height="480" fill="#fff"/><g font-family="system-ui" fill="#162233">
+<text x="30" y="34" font-size="23" font-weight="bold">VAmPI GET / · Formal localhost run</text>
+<text x="30" y="64" font-size="15">Cumulative latency percentiles from Locust CSV history</text>
+<line x1="80" x2="850" y1="400" y2="400" stroke="#ddd"/><text x="50" y="404" font-size="13">0</text>
+<line x1="80" x2="850" y1="342" y2="342" stroke="#ddd"/><text x="50" y="346" font-size="13">2</text>
+<line x1="80" x2="850" y1="284" y2="284" stroke="#ddd"/><text x="50" y="288" font-size="13">4</text>
+<line x1="80" x2="850" y1="226" y2="226" stroke="#ddd"/><text x="50" y="230" font-size="13">6</text>
+<line x1="80" x2="850" y1="168" y2="168" stroke="#ddd"/><text x="50" y="172" font-size="13">8</text>
+<line x1="80" x2="850" y1="110" y2="110" stroke="#ddd"/><text x="50" y="114" font-size="13">10</text>
+<text x="80.0" y="427" text-anchor="middle" font-size="13">0</text>
+<text x="208.33333333333334" y="427" text-anchor="middle" font-size="13">5</text>
+<text x="336.6666666666667" y="427" text-anchor="middle" font-size="13">10</text>
+<text x="465.0" y="427" text-anchor="middle" font-size="13">15</text>
+<text x="593.3333333333334" y="427" text-anchor="middle" font-size="13">20</text>
+<text x="721.6666666666666" y="427" text-anchor="middle" font-size="13">25</text>
+<text x="850.0" y="427" text-anchor="middle" font-size="13">30</text>
+<polyline points="80.0,400.0 131.3,139.0 157.0,139.0 182.7,139.0 208.3,139.0 234.0,168.0 259.7,197.0 285.3,168.0 311.0,197.0 336.7,197.0 362.3,197.0 388.0,255.0 413.7,255.0 439.3,255.0 465.0,255.0 490.7,255.0 516.3,255.0 542.0,255.0 567.7,284.0 593.3,284.0 619.0,284.0 644.7,284.0 670.3,284.0 696.0,284.0 721.7,226.0 747.3,284.0 773.0,284.0 798.7,197.0 824.3,284.0 850.0,284.0" fill="none" stroke="#126782" stroke-width="5" stroke-dasharray="1 0"/>
+<text x="575" y="64" font-size="15" fill="#126782">p50</text>
+<polyline points="80.0,400.0 131.3,139.0 157.0,139.0 182.7,139.0 208.3,139.0 234.0,139.0 259.7,139.0 285.3,139.0 311.0,139.0 336.7,139.0 362.3,139.0 388.0,168.0 413.7,168.0 439.3,168.0 465.0,168.0 490.7,168.0 516.3,197.0 542.0,197.0 567.7,197.0 593.3,168.0 619.0,168.0 644.7,168.0 670.3,168.0 696.0,168.0 721.7,168.0 747.3,168.0 773.0,168.0 798.7,168.0 824.3,168.0 850.0,139.0" fill="none" stroke="#a4460f" stroke-width="4" stroke-dasharray="11 6"/>
+<text x="670" y="64" font-size="15" fill="#a4460f">p95</text>
+<polyline points="80.0,400.0 131.3,139.0 157.0,139.0 182.7,139.0 208.3,139.0 234.0,139.0 259.7,139.0 285.3,139.0 311.0,139.0 336.7,139.0 362.3,139.0 388.0,168.0 413.7,168.0 439.3,168.0 465.0,168.0 490.7,168.0 516.3,197.0 542.0,197.0 567.7,197.0 593.3,168.0 619.0,168.0 644.7,168.0 670.3,168.0 696.0,168.0 721.7,168.0 747.3,168.0 773.0,168.0 798.7,168.0 824.3,168.0 850.0,139.0" fill="none" stroke="#5e3897" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="765" y="64" font-size="15" fill="#5e3897">p99</text>
+<text x="15" y="100" font-size="14">ms</text><text x="340" y="456" font-size="14">Seconds since first recorded request</text></g></svg>

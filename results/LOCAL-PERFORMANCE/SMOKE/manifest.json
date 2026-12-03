@@ -1,0 +1,25 @@
+{
+  "command": [
+    "E:\\shajgoj\\.venv\\Scripts\\python.exe",
+    "-m",
+    "locust",
+    "-f",
+    "performance/locustfile.py",
+    "--headless",
+    "--host",
+    "http://127.0.0.1:5000",
+    "--html",
+    "results\\LOCAL-PERFORMANCE\\SMOKE\\report.html",
+    "--csv",
+    "results\\LOCAL-PERFORMANCE\\SMOKE\\locust",
+    "--csv-full-history",
+    "--only-summary"
+  ],
+  "profile": "smoke",
+  "origin": "http://127.0.0.1:5000",
+  "locust": "2.48.0",
+  "start": "2026-12-04T02:18:19.525210+06:00",
+  "end": "2026-12-04T02:18:29.535740+06:00",
+  "wall_seconds": 10.01053,
+  "exit_code": 0
+}
