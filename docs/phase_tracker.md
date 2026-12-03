@@ -1,0 +1,18 @@
+# Phase tracker
+
+| Phase | Status | Actual deliverables | Verification result | Commit SHA | Remote push status | Blocker |
+|---|---|---|---|---|---|---|
+| 01 | Partially completed | Scope, environment and evidence inventory | Python, dependencies and remote metadata verified | [`e568dea`](https://github.com/Trisha-SWE/Ai-assist-testting-with-shajgoj/commit/e568dea2bc1c790367a5f216dd0d1fc54395bda2) | Published to main | Original evidence and Git write access |
+| 02 | Partially completed | Candidate requirements, scenarios, review, traceability and issue register | 14 mapped requirements and 32 reconstructed scenarios | [`f299bc7`](https://github.com/Trisha-SWE/Ai-assist-testting-with-shajgoj/commit/f299bc7428cc62d40f9f5a56d9dcd4b13832441d) | Published to main | Exact P1 source and approved review record |
+| 03 | Partially completed | Model, Gherkin, archive runner and browser page objects | Fixture runs passed. Live page objects still need integration and execution | [`9c952db`](https://github.com/Trisha-SWE/Ai-assist-testting-with-shajgoj/commit/9c952db4666e7d8f9405719c36307645ef855b2c) | Published to main | Complete live browser implementation |
+| 04 | Partially completed | RUN-01 and live browser ledger | 12 fixture passes, 5 live passes, 1 partial | [`3b6b4cd`](https://github.com/Trisha-SWE/Ai-assist-testting-with-shajgoj/commit/3b6b4cd3046776e8278c4dc59ce21a74a48061d5) | Published to main | Screenshots and remaining live journeys |
+| 05 | Partially completed | Code review, three corrections, mutation/restoration and RUN-02 | 12 comparable passes, one deliberate failure, one restored pass | [`0cd9b61`](https://github.com/Trisha-SWE/Ai-assist-testting-with-shajgoj/commit/0cd9b615883f679fbe62f453383ecba023b53b56) | Published to main | Student approval of recommendations |
+| 06 | Partially completed | Conceptual DFD source, exports, STRIDE and defensive cases | Six categories reviewed. Scores recalculated | [`b950486`](https://github.com/Trisha-SWE/Ai-assist-testting-with-shajgoj/commit/b950486d8ba53170e49b14a2f31910e7434b2697) | Published to main | Student threat notes and review |
+| 07 | Blocked | Read-only API probe and passive ZAP analysis status | Socket permission denied before HTTP | [`c3b2deb`](https://github.com/Trisha-SWE/Ai-assist-testting-with-shajgoj/commit/c3b2deb7303084721be8f263145b4f829bc09a3a) | Published to main | Reachable approved VAmPI, ZAP and instructor acceptance |
+| 08 | Blocked | Local workload and Locust script | Python syntax checked. No load execution | [`1418255`](https://github.com/Trisha-SWE/Ai-assist-testting-with-shajgoj/commit/141825526df77f2021564ce3a54413ef508aac99) | Published to main | Reachable VAmPI and Locust runtime |
+| 09 | Partially completed | Private review draft and supporting write-ups | 54 headings included | [`860a6f2`](https://github.com/Trisha-SWE/Ai-assist-testting-with-shajgoj/commit/860a6f217714d052bca78f7d8c4d50cc36a10456) | Published to main | Missing evidence and student-only inputs |
+| 10 | Partially completed | Word, PDF, HTML register, diagrams ZIP and checklist | Local links resolve. PDF pages rendered and reviewed. DOCX headings structurally verified | Commit containing this tracker | Published to main | Remote publication, Word render and final academic audit |
+
+The phase commits package the available work. Execution status and blockers in the table describe the underlying testing and report deliverables.
+
+Resume at Phase 01 evidence intake when original files are available. Independently resume Phase 03 at live page object integration and Phase 07 when the approved local target is accessible. Preserve the existing RUN-01 and RUN-02 archives.
