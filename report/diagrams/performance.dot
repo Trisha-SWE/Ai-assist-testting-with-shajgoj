@@ -1,0 +1,11 @@
+digraph Workflow {
+rankdir=TB;
+node [shape=box];
+n0 [label="Read-only workload"];
+n0 -> n1;
+n1 [label="Smoke run"];
+n1 -> n2;
+n2 [label="Bounded formal profile"];
+n2 -> n3;
+n3 [label="Raw metrics and analysis"];
+}

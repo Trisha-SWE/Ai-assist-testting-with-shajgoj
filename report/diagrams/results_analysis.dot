@@ -1,0 +1,11 @@
+digraph Workflow {
+rankdir=TB;
+node [shape=box];
+n0 [label="RUN-01 baseline"];
+n0 -> n1;
+n1 [label="Three source corrections"];
+n1 -> n2;
+n2 [label="RUN-02 comparison"];
+n2 -> n3;
+n3 [label="Verified conclusions"];
+}

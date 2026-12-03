@@ -1,0 +1,11 @@
+digraph Workflow {
+rankdir=TB;
+node [shape=box];
+n0 [label="Requirements"];
+n0 -> n1;
+n1 [label="Manual observations"];
+n1 -> n2;
+n2 [label="Fixture and live checks"];
+n2 -> n3;
+n3 [label="Review draft"];
+}

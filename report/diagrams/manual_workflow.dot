@@ -1,0 +1,11 @@
+digraph Workflow {
+rankdir=TB;
+node [shape=box];
+n0 [label="Historical notes"];
+n0 -> n1;
+n1 [label="Test objectives"];
+n1 -> n2;
+n2 [label="Current browser observations"];
+n2 -> n3;
+n3 [label="Evidence index"];
+}

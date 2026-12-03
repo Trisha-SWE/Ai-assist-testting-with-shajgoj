@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="340" viewBox="0 0 560 340">
+<rect width="560" height="340" fill="white"/>
+<rect x="45" y="14" width="470" height="60" rx="7" fill="#f1f4f7" stroke="#283a4d"/>
+<text x="280" y="51" text-anchor="middle" font-family="serif" font-size="22">Read-only workload</text>
+<path d="M280 75 v18 m-5 -5 l5 5 5 -5" fill="none" stroke="#283a4d"/>
+<rect x="45" y="96" width="470" height="60" rx="7" fill="#f1f4f7" stroke="#283a4d"/>
+<text x="280" y="133" text-anchor="middle" font-family="serif" font-size="22">Smoke run</text>
+<path d="M280 157 v18 m-5 -5 l5 5 5 -5" fill="none" stroke="#283a4d"/>
+<rect x="45" y="178" width="470" height="60" rx="7" fill="#f1f4f7" stroke="#283a4d"/>
+<text x="280" y="215" text-anchor="middle" font-family="serif" font-size="22">Bounded formal profile</text>
+<path d="M280 239 v18 m-5 -5 l5 5 5 -5" fill="none" stroke="#283a4d"/>
+<rect x="45" y="260" width="470" height="60" rx="7" fill="#f1f4f7" stroke="#283a4d"/>
+<text x="280" y="297" text-anchor="middle" font-family="serif" font-size="22">Raw metrics and analysis</text>
+</svg>
