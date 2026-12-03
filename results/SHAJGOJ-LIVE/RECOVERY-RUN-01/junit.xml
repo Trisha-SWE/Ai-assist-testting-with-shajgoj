@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="Shajgoj live" tests="5" failures="0" skipped="0"><testcase name="valid_search" classname="LIVE-01" /><testcase name="unknown_search" classname="LIVE-02" /><testcase name="category" classname="LIVE-03" /><testcase name="product_price" classname="LIVE-04" /><testcase name="guest_bag" classname="LIVE-05" /></testsuite>

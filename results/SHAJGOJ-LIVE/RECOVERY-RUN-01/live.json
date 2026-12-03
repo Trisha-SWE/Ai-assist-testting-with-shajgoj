@@ -1,0 +1,55 @@
+{
+  "start": "2026-12-04T02:17:06.050226+06:00",
+  "command": "E:\\shajgoj\\.venv\\Scripts\\python.exe E:\\shajgoj\\automation\\live_suite.py results/SHAJGOJ-LIVE/RECOVERY-RUN-01",
+  "target": "https://shop.shajgoj.com/",
+  "scenarios": [
+    {
+      "id": "LIVE-01",
+      "test": "valid_search",
+      "start": "2026-12-04T02:17:06.607183+06:00",
+      "status": "passed",
+      "screenshot": "LIVE-01.png",
+      "url": "https://shop.shajgoj.com/shop?query=sunscreen",
+      "end": "2026-12-04T02:17:10.556560+06:00"
+    },
+    {
+      "id": "LIVE-02",
+      "test": "unknown_search",
+      "start": "2026-12-04T02:17:10.572179+06:00",
+      "status": "passed",
+      "screenshot": "LIVE-02.png",
+      "url": "https://shop.shajgoj.com/shop?query=xyzabc123",
+      "end": "2026-12-04T02:17:13.214718+06:00"
+    },
+    {
+      "id": "LIVE-03",
+      "test": "category",
+      "start": "2026-12-04T02:17:13.224649+06:00",
+      "status": "passed",
+      "screenshot": "LIVE-03.png",
+      "url": "https://shop.shajgoj.com/product-category/skin",
+      "end": "2026-12-04T02:17:15.286227+06:00"
+    },
+    {
+      "id": "LIVE-04",
+      "test": "product_price",
+      "start": "2026-12-04T02:17:15.300751+06:00",
+      "status": "passed",
+      "screenshot": "LIVE-04.png",
+      "url": "https://shop.shajgoj.com/product/dot-key-vitamin-c-e-sunscreen-spf-50-pa",
+      "end": "2026-12-04T02:17:19.091279+06:00"
+    },
+    {
+      "id": "LIVE-05",
+      "test": "guest_bag",
+      "start": "2026-12-04T02:17:19.110651+06:00",
+      "status": "passed",
+      "screenshot": "LIVE-05.png",
+      "url": "https://shop.shajgoj.com/product/dot-key-vitamin-c-e-sunscreen-spf-50-pa",
+      "end": "2026-12-04T02:17:20.833948+06:00"
+    }
+  ],
+  "browser": "158.0.8127.89",
+  "end": "2026-12-04T02:17:21.155810+06:00",
+  "exit_code": 0
+}
