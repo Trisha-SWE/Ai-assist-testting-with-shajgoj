@@ -1,0 +1,47 @@
+[
+  {
+    "id": "laneige",
+    "name": "Laneige Sunscreen",
+    "brand": "Laneige",
+    "original": 350,
+    "selling": 299,
+    "stock": 3,
+    "category": "Skin > K-Beauty > Sunscreen"
+  },
+  {
+    "id": "shade27",
+    "name": "Swiss Beauty Nude Bomb",
+    "brand": "Swiss Beauty",
+    "original": 450,
+    "selling": 335,
+    "stock": 0,
+    "category": "Makeup"
+  },
+  {
+    "id": "hotnude",
+    "name": "Swiss Beauty Hot Nude",
+    "brand": "Swiss Beauty",
+    "original": 450,
+    "selling": 299,
+    "stock": 5,
+    "category": "Makeup"
+  },
+  {
+    "id": "bob",
+    "name": "BOB Mascara",
+    "brand": "BOB",
+    "original": 350,
+    "selling": 299,
+    "stock": 5,
+    "category": "Makeup"
+  },
+  {
+    "id": "threshold",
+    "name": "Swiss Beauty Threshold Fixture",
+    "brand": "Swiss Beauty",
+    "original": 999,
+    "selling": 999,
+    "stock": 2,
+    "category": "Makeup"
+  }
+]
