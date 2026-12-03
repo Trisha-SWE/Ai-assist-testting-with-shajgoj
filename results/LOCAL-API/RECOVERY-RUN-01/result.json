@@ -1,0 +1,29 @@
+{
+  "method": "GET",
+  "url": "http://127.0.0.1:5000/",
+  "expected_status": 200,
+  "request_headers": {
+    "Accept": "application/json"
+  },
+  "command": "E:\\shajgoj\\.venv\\Scripts\\python.exe E:\\shajgoj\\automation\\local_api.py results/LOCAL-API/RECOVERY-RUN-01",
+  "start": "2026-12-04T02:18:00.509292+06:00",
+  "status": 200,
+  "content_type": "application/json",
+  "response_headers": {
+    "Server": "Werkzeug/2.2.3 Python/3.11.18",
+    "Date": "Thu, 03 Dec 2026 20:18:00 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "271"
+  },
+  "response_body": "{ \"message\": \"VAmPI the Vulnerable API\", \"help\": \"VAmPI is a vulnerable on purpose API. It was created in order to evaluate the efficiency of third party tools in identifying vulnerabilities in APIs but it can also be used in learning/teaching purposes.\", \"vulnerable\":0}",
+  "assertions": {
+    "http_200": true,
+    "application_json": true,
+    "valid_json": true,
+    "vampi_identity_and_fields": true
+  },
+  "outcome": "passed",
+  "end": "2026-12-04T02:18:00.536521+06:00",
+  "elapsed_ms": 27.195,
+  "exit_code": 0
+}
