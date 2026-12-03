@@ -1,0 +1,105 @@
+{
+  "start": "2026-12-04T02:19:07.653803+06:00",
+  "origin": "http://127.0.0.1:5000",
+  "proxy": "127.0.0.1:8099",
+  "mode": "Passive only, fresh profile with in-scope records only",
+  "startup": [
+    "C:\\Program Files\\Java\\jdk-23\\bin\\java.exe",
+    "-jar",
+    "E:\\shajgoj\\output\\recovery\\zap\\ZAP_2.17.1\\zap-2.17.1.jar",
+    "-daemon",
+    "-silent",
+    "-host",
+    "127.0.0.1",
+    "-port",
+    "8099",
+    "-dir",
+    "E:\\shajgoj\\output\\recovery\\zap-session",
+    "-config",
+    "api.key=[redacted]"
+  ],
+  "version": "2.17.1",
+  "proxied_requests": [
+    {
+      "url": "http://127.0.0.1:5000/",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "server": "Werkzeug/2.2.3 Python/3.11.18",
+        "content-type": "application/json",
+        "content-length": "271"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:5000/openapi.json",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "server": "Werkzeug/2.2.3 Python/3.11.18",
+        "content-type": "application/json",
+        "content-length": "12613"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:5000/ui/",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "server": "Werkzeug/2.2.3 Python/3.11.18",
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "1481"
+      }
+    }
+  ],
+  "passive_records_remaining": 0,
+  "severity_rules": {
+    "Low": 2,
+    "Medium": 2,
+    "Informational": 1
+  },
+  "severity_instances": {
+    "Low": 6,
+    "Medium": 2,
+    "Informational": 1
+  },
+  "unique_rules": 5,
+  "alert_instances": 9,
+  "confidences": {
+    "High": 4,
+    "Medium": 5
+  },
+  "direct_corroboration": [
+    {
+      "url": "http://127.0.0.1:5000/",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "server": "Werkzeug/2.2.3 Python/3.11.18",
+        "content-type": "application/json",
+        "content-length": "271"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:5000/openapi.json",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "server": "Werkzeug/2.2.3 Python/3.11.18",
+        "content-type": "application/json",
+        "content-length": "12613"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:5000/ui/",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "server": "Werkzeug/2.2.3 Python/3.11.18",
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "1481"
+      }
+    }
+  ],
+  "outcome": "completed",
+  "end": "2026-12-04T02:19:29.922786+06:00"
+}
